@@ -1,0 +1,12 @@
+2026-04-15 16:55:36 | DEBUG    | trading_bot.setup_logging:56 | Logger initialised — log file: C:\Users\aicom\Desktop\assignment\logs\trading_bot_20260415_165536.log
+2026-04-15 16:55:36 | DEBUG    | trading_bot.__init__:51 | Initialising Binance Futures Testnet client...
+2026-04-15 16:55:36 | INFO     | trading_bot.__init__:61 | Binance Futures Testnet client initialised successfully.
+2026-04-15 16:55:36 | DEBUG    | trading_bot.validate_order_type:92 | Order type validated: LIMIT
+2026-04-15 16:55:36 | DEBUG    | trading_bot.validate_symbol:50 | Symbol validated: ETHUSDT
+2026-04-15 16:55:36 | DEBUG    | trading_bot.validate_side:70 | Side validated: SELL
+2026-04-15 16:55:36 | DEBUG    | trading_bot.validate_quantity:111 | Quantity validated: 0.1
+2026-04-15 16:55:36 | DEBUG    | trading_bot.validate_price:134 | Price validated: 4000.0
+2026-04-15 16:55:36 | INFO     | trading_bot.place_order:56 | Order request: SELL ETHUSDT LIMIT qty=0.1 price=4000.0 stop=None
+2026-04-15 16:55:36 | INFO     | trading_bot.place_limit_order:136 | Placing LIMIT order: SELL ETHUSDT qty=0.1 price=4000.0
+2026-04-15 16:55:37 | INFO     | trading_bot.place_limit_order:150 | LIMIT order placed — orderId: 8644984358
+2026-04-15 16:55:37 | DEBUG    | trading_bot.place_limit_order:151 | Full order response: {'orderId': 8644984358, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJe58e4f40b1d4e7cedd028b', 'price': '4000.00', 'avgPrice': '0.00', 'origQty': '0.100', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776252337074}

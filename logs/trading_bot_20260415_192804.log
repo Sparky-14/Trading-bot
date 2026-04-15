@@ -1,0 +1,7 @@
+2026-04-15 19:28:04 | DEBUG    | trading_bot.setup_logging:39 | Logging started -> C:\Users\aicom\Desktop\assignment\logs\trading_bot_20260415_192804.log
+2026-04-15 19:28:04 | DEBUG    | trading_bot.__init__:30 | Connecting to Binance Futures Testnet...
+2026-04-15 19:28:05 | INFO     | trading_bot.__init__:33 | Binance Futures Testnet client initialised successfully.
+2026-04-15 19:28:05 | INFO     | trading_bot.place_order:17 | Order: BUY BTCUSDT MARKET qty=0.01 price=None stop=None
+2026-04-15 19:28:05 | INFO     | trading_bot.place_market_order:47 | Placing MARKET BUY BTCUSDT qty=0.01
+2026-04-15 19:28:05 | INFO     | trading_bot.place_market_order:52 | Order placed - orderId: 13037104722
+2026-04-15 19:28:05 | DEBUG    | trading_bot.place_market_order:53 | Response: {'orderId': 13037104722, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ44271343764de5c94ecd82', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776261485616}
